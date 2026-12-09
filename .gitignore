@@ -1,0 +1,17 @@
+*.vcxproj
+*.filters
+*.user
+*.json
+*.recipe
+*.ilk
+*.log
+/17. zad 17/x64/Debug
+/17/x64
+*.command
+*.obj
+*.lastbuildstate
+/18. zad 18/x64/Debug
+*.slnx
+*.tlog
+*.idb
+*.pdb
